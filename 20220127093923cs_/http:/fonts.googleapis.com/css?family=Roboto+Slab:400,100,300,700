@@ -1,0 +1,46 @@
+@font-face {
+  font-family: 'Roboto Slab';
+  font-style: normal;
+  font-weight: 100;
+  src: url(../../../20220127130825im_/https:/fonts.gstatic.com/s/robotoslab/v16/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojIWmb2Rm.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Roboto Slab';
+  font-style: normal;
+  font-weight: 300;
+  src: url(../../../20220127130825im_/https:/fonts.gstatic.com/s/robotoslab/v16/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjo0oSmb2Rm.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Roboto Slab';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../../../20220127130825im_/https:/fonts.gstatic.com/s/robotoslab/v16/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Roboto Slab';
+  font-style: normal;
+  font-weight: 700;
+  src: url(../../../20220127130825im_/https:/fonts.gstatic.com/s/robotoslab/v16/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoa4Omb2Rm.ttf) format('truetype');
+}
+
+/*
+     FILE ARCHIVED ON 13:08:25 Jan 27, 2022 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 09:04:49 Mar 21, 2022.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 1194.682
+  exclusion.robots: 0.246
+  exclusion.robots.policy: 0.234
+  RedisCDXSource: 16.291
+  esindex: 0.008
+  LoadShardBlock: 134.774 (3)
+  PetaboxLoader3.datanode: 150.53 (5)
+  CDXLines.iter: 147.002 (3)
+  load_resource: 167.772 (2)
+  PetaboxLoader3.resolve: 99.233 (2)
+*/

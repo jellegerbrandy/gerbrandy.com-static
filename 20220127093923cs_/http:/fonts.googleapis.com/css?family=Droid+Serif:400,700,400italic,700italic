@@ -1,0 +1,46 @@
+@font-face {
+  font-family: 'Droid Serif';
+  font-style: italic;
+  font-weight: 400;
+  src: url(../../../20220127063842im_/http:/fonts.gstatic.com/s/droidserif/v18/tDbK2oqRg1oM3QBjjcaDkOr4nAfcGw.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Droid Serif';
+  font-style: italic;
+  font-weight: 700;
+  src: url(../../../20220127063842im_/http:/fonts.gstatic.com/s/droidserif/v18/tDbX2oqRg1oM3QBjjcaDkOr4lLz5CwOnTQ.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Droid Serif';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../../../20220127063842im_/http:/fonts.gstatic.com/s/droidserif/v18/tDbI2oqRg1oM3QBjjcaDkOr9rAA.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Droid Serif';
+  font-style: normal;
+  font-weight: 700;
+  src: url(../../../20220127063842im_/http:/fonts.gstatic.com/s/droidserif/v18/tDbV2oqRg1oM3QBjjcaDkOJGiRD7OwQ.ttf) format('truetype');
+}
+
+/*
+     FILE ARCHIVED ON 06:38:42 Jan 27, 2022 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 09:04:50 Mar 21, 2022.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 1324.922
+  exclusion.robots: 0.248
+  exclusion.robots.policy: 0.237
+  RedisCDXSource: 3.178
+  esindex: 0.012
+  LoadShardBlock: 64.444 (4)
+  PetaboxLoader3.datanode: 69.739 (5)
+  CDXLines.iter: 185.788 (4)
+  load_resource: 60.97
+  PetaboxLoader3.resolve: 43.847
+*/
